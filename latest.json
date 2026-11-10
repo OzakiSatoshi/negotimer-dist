@@ -1,6 +1,6 @@
 {
-  "version": "1.5.5",
-  "url": "https://github.com/OzakiSatoshi/negotimer-dist/releases/download/v1.5.5/negotimer-setup-1.5.5.exe",
-  "sha256": "C351DC19A53B3AF9DB1E3F1A0735A318C8589268F20A08519806D8E69FA6C8DA",
-  "notes": "バージョン番号を Android 版・iPhone 版とそろえて 1.5.5 にしました（機能の変更はありません）。 / The version number now matches the Android and iPhone apps (1.5.5). No feature changes."
+  "version": "1.5.7",
+  "url": "https://github.com/OzakiSatoshi/negotimer-dist/releases/download/v1.5.7/negotimer-setup-1.5.7.exe",
+  "sha256": "5356D2CED30C46CE3030C4D822F058AC6EC1933B78B5809B9A927B474DC1F27A",
+  "notes": "会議への参加が Mac 版と同じかんたんな形になりました（カメラと名前が自動）。「アピール」は「発表」に、流れの図も入りました。 / Joining a meeting is now as simple as on the Mac (camera and name are set for you). \"Appeal\" is now \"Pitch\", and the flow diagram is in."
 }
