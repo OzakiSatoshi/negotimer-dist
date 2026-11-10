@@ -1,6 +1,6 @@
 {
-  "version": "1.5.7",
-  "url": "https://github.com/OzakiSatoshi/negotimer-dist/releases/download/v1.5.7/negotimer-setup-1.5.7.exe",
-  "sha256": "5356D2CED30C46CE3030C4D822F058AC6EC1933B78B5809B9A927B474DC1F27A",
-  "notes": "会議への参加が Mac 版と同じかんたんな形になりました（カメラと名前が自動）。「アピール」は「発表」に、流れの図も入りました。 / Joining a meeting is now as simple as on the Mac (camera and name are set for you). \"Appeal\" is now \"Pitch\", and the flow diagram is in."
+  "version": "1.5.8",
+  "url": "https://github.com/OzakiSatoshi/negotimer-dist/releases/download/v1.5.8/negotimer-setup-1.5.8.exe",
+  "sha256": "1C4107A82314FA3E6D4D18AACD931D6A5CFB147DCC41AA27CA12B88A7CE4BC39",
+  "notes": "発表のあと、最初の質問者の前にも「質問者交代」の時間が入るようになりました。 / The \"Between Questioners\" break now also comes between the pitch and the first questioner."
 }
