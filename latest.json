@@ -1,6 +1,6 @@
 {
-  "version": "1.5.8",
-  "url": "https://github.com/OzakiSatoshi/negotimer-dist/releases/download/v1.5.8/negotimer-setup-1.5.8.exe",
-  "sha256": "1C4107A82314FA3E6D4D18AACD931D6A5CFB147DCC41AA27CA12B88A7CE4BC39",
-  "notes": "発表のあと、最初の質問者の前にも「質問者交代」の時間が入るようになりました。 / The \"Between Questioners\" break now also comes between the pitch and the first questioner."
+  "version": "1.5.9",
+  "url": "https://github.com/OzakiSatoshi/negotimer-dist/releases/download/v1.5.9/negotimer-setup-1.5.9.exe",
+  "sha256": "523B6158DE647A3E5642E973596963548FF03AAA784BB18C5EDBEA64B924FF7A",
+  "notes": "数字だけを大きく出す特大表示、すぐ計れる「1つだけ計る」、F11 の全画面が入りました。 / New: a big display that shows only the numbers, a quick timer, and full screen with F11."
 }
