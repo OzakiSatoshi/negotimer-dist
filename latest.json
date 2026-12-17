@@ -1,6 +1,6 @@
 {
-  "version": "1.5.9",
-  "url": "https://github.com/OzakiSatoshi/negotimer-dist/releases/download/v1.5.9/negotimer-setup-1.5.9.exe",
-  "sha256": "523B6158DE647A3E5642E973596963548FF03AAA784BB18C5EDBEA64B924FF7A",
-  "notes": "数字だけを大きく出す特大表示、すぐ計れる「1つだけ計る」、F11 の全画面が入りました。 / New: a big display that shows only the numbers, a quick timer, and full screen with F11."
+  "version": "1.5.11",
+  "url": "https://github.com/OzakiSatoshi/negotimer-dist/releases/download/v1.5.11/negotimer-setup-1.5.11.exe",
+  "sha256": "842E93BC6A49EFE820FE2F6DFFA58B1681D7CCD968A394545939DB9D43714106",
+  "notes": "一時停止を大きく・スキップを小さくし、スキップを「元に戻す」で取り消せるようにしました。 / Pause is now large, Skip is small, and you can undo a skip."
 }
